@@ -8,11 +8,18 @@ The interface allows the user to, quickly switch between Logic Pro X and Pro Too
 
 This image shows, the Logic Pro X tab of the Max MSP patch in Presentation Mode with the transport and key commands shown.
 
+The video link below shows an example of Logic Pro X being controlled by the Behringer controller.
+
+https://drive.google.com/file/d/1MvV07JT1l9-dRRYfUGNCNJjXtHJXUTNQ/view?usp=sharing
+
+
 ![screen shot 2018-05-14 at 21 13 38](https://user-images.githubusercontent.com/37668168/40021970-7c9968f4-57be-11e8-8a17-7e7e8c2ecfed.png)
 
 This image shows, the Pro Tools tab of the Max MSP patch in Presentation Mode with the transport and key commands shown.
 
+The video link below shows an example of Pro Tools 12 being controlled by the Behringer controller.
 
+https://drive.google.com/file/d/1vyV9NXLw4asow3FM2KcHd0c6dtCyLF3y/view?usp=sharing
 
 
 
