@@ -11,3 +11,8 @@ https://itunes.apple.com/us/app/logic-remote/id638394624?mt=8
 The video link below explains in more detail why I created the Super Transport.
 
 https://drive.google.com/file/d/14gvawrgvcKZFfaUYX5MFHB14fGEW3hbk/view?usp=sharing
+
+The video link below explains my plans for further development of the Super Controller and the integration with the Behringer BCF2000.
+
+https://drive.google.com/file/d/1ayHGvGxuDb2UifqWDXgfuNaeOVfw0W73/view?usp=sharing
+
