@@ -1,5 +1,7 @@
 # **Logic Pro X**
 
+**Please note: The click tracks in the video examples are loud, please turn the volume.**
+
 The image below shows the Logic Pro X tab for the Max MSP Patch.
 
 ![screen shot 2018-05-14 at 21 48 02](https://user-images.githubusercontent.com/37668168/40022657-8db15fc8-57c0-11e8-81d1-907e743363fc.png)
