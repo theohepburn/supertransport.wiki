@@ -8,4 +8,6 @@ https://itunes.apple.com/gb/app/pro-tools-control/id1017075761?mt=8
 
 https://itunes.apple.com/us/app/logic-remote/id638394624?mt=8
 
+The video link below explains in more detail why I created the Super Transport.
 
+https://drive.google.com/file/d/14gvawrgvcKZFfaUYX5MFHB14fGEW3hbk/view?usp=sharing
